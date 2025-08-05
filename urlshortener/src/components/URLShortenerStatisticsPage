@@ -1,0 +1,18 @@
+// In components/URLShortenerPage.tsx
+
+type StatType = {
+  original: string;
+  short: string;
+  expiry: string;
+  shortcode: string;
+};
+
+type Props = {
+  addStatistic: (stat: StatType) => void;
+  usedShortcodes: Set<string>;
+};
+
+// Use Props in the function signature
+export default function URLShortenerPage({ addStatistic, usedShortcodes }: Props) {
+  // ...component code...
+}
